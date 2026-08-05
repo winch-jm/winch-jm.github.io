@@ -12,7 +12,7 @@
 - title: Research Experience
   type: time_table
   contents:
-    - title: Grad Student Researcher (Unpaid)
+    - title: Grad Student Researcher
       institution: Carnegie Mellon University
       year: Sept 2025 - Present
       description:
@@ -82,4 +82,4 @@
 - title: Other Interests
   type: list
   contents:
-    - <u>Hobbies:</u> Trekking, Photography, Classical Guitar
+    - <u>Hobbies:</u> Running, Movies, Classical Guitar
