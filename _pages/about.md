@@ -16,7 +16,7 @@ selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons at the bottom of the page
 ---
 
-I am an M.S. student in Computational Biology at [Carnegie Mellon University](https://cbd.cmu.edu/), where I am fortunate work in the [Ma Lab](https://www.cs.cmu.edu/~jianma/) with [Spencer Krieger](https://spencerkrieger.com/) (now at [Dartmouth](https://kriegerlab.com/)). I develop machine-learning methods for spatial transcriptomics and single-cell data, with an emphasis on robust representation learning, interpretable models, and biologically grounded evaluation.
+I am an M.S. student in Computational Biology at [Carnegie Mellon University](https://cbd.cmu.edu/), where I am fortunate to work in the [Ma Lab](https://www.cs.cmu.edu/~jianma/) with [Spencer Krieger](https://spencerkrieger.com/) (now at [Dartmouth](https://kriegerlab.com/)). I develop machine-learning methods for spatial transcriptomics and single-cell data, with an emphasis on robust representation learning, interpretable models, and biologically grounded evaluation.
 
 My current research focuses on a framework for identifying and removing transcript admixture from imaging-based spatial transcriptomics data. I study how segmentation errors and measurement noise affect cell-type annotations, marker-gene specificity, and downstream biological conclusions, and whether learned cleaning methods can improve robustness across tissues and experimental conditions.
 
